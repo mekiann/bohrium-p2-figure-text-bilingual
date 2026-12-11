@@ -1,0 +1,51 @@
+{
+  "case_id": "example-case2-long-label-overflow",
+  "target_language": "bilingual",
+  "labels": [
+    {
+      "id": "L1",
+      "role": "axis_x",
+      "original_text": "浓度",
+      "issue_count": 0,
+      "issues": []
+    },
+    {
+      "id": "L2",
+      "role": "annotation",
+      "original_text": "IC50=12.5ug/mL",
+      "issue_count": 1,
+      "issues": [
+        {
+          "rule": "R18",
+          "severity": "error",
+          "desc": "微符号误写为字母 u (u for micro sign)",
+          "matched": "5ug",
+          "suggestion": "5µg",
+          "reason": "微用 µ：µm、µL，不写 um、uL"
+        }
+      ]
+    },
+    {
+      "id": "L3",
+      "role": "legend",
+      "original_text": "未处理",
+      "issue_count": 0,
+      "issues": []
+    },
+    {
+      "id": "L4",
+      "role": "legend",
+      "original_text": "处理后",
+      "issue_count": 0,
+      "issues": []
+    },
+    {
+      "id": "L5",
+      "role": "note",
+      "original_text": "误差线为标准差",
+      "issue_count": 0,
+      "issues": []
+    }
+  ],
+  "total_issues": 1
+}

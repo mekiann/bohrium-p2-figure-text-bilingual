@@ -1,0 +1,111 @@
+{
+  "case_id": "example-case2-long-label-overflow",
+  "format": "stacked",
+  "glossary_terms": 5,
+  "labels": [
+    {
+      "id": "L1",
+      "role": "axis_x",
+      "location": "x 轴标题",
+      "original_text": "浓度",
+      "exact_text_zh": "纳米颗粒悬浮液浓度 (mg/mL)",
+      "exact_text_en": "Concentration of nanoparticle suspension (mg/mL)",
+      "assembled_text": "纳米颗粒悬浮液浓度 (mg/mL)\nConcentration of nanoparticle suspension (mg/mL)",
+      "format": "stacked",
+      "box": {
+        "h": 44,
+        "w": 240,
+        "x": 260,
+        "y": 430
+      },
+      "rotated": null,
+      "font_size_pt": 11,
+      "flags": []
+    },
+    {
+      "id": "L2",
+      "role": "annotation",
+      "location": "曲线旁注释",
+      "original_text": "IC50=12.5ug/mL",
+      "exact_text_zh": null,
+      "exact_text_en": null,
+      "assembled_text": "IC₅₀ = 12.5 µg/mL",
+      "format": "stacked",
+      "box": {
+        "h": 22,
+        "w": 150,
+        "x": 430,
+        "y": 180
+      },
+      "rotated": null,
+      "font_size_pt": 10,
+      "flags": []
+    },
+    {
+      "id": "L3",
+      "role": "legend",
+      "location": "图例第 1 项",
+      "original_text": "未处理",
+      "exact_text_zh": "未处理对照（37 °C 培养 24 h）",
+      "exact_text_en": "Untreated control (37 °C, 24 h)",
+      "assembled_text": "未处理对照（37 °C 培养 24 h）\nUntreated control (37 °C, 24 h)",
+      "format": "stacked",
+      "box": {
+        "h": 36,
+        "w": 200,
+        "x": 470,
+        "y": 90
+      },
+      "rotated": null,
+      "font_size_pt": 9,
+      "flags": []
+    },
+    {
+      "id": "L4",
+      "role": "legend",
+      "location": "图例第 2 项（与 L3 故意过近，测碰撞）",
+      "original_text": "处理后",
+      "exact_text_zh": "处理后（37 °C 培养 24 h）",
+      "exact_text_en": "Treated (37 °C, 24 h)",
+      "assembled_text": "处理后（37 °C 培养 24 h）\nTreated (37 °C, 24 h)",
+      "format": "stacked",
+      "box": {
+        "h": 36,
+        "w": 200,
+        "x": 470,
+        "y": 118
+      },
+      "rotated": null,
+      "font_size_pt": 9,
+      "flags": []
+    },
+    {
+      "id": "L5",
+      "role": "note",
+      "location": "图下小字注释（字号故意低于下限）",
+      "original_text": "误差线为标准差",
+      "exact_text_zh": "误差线为标准差（n = 3 次独立重复）",
+      "exact_text_en": "Error bars: SD (n = 3 independent replicates)",
+      "assembled_text": "误差线为标准差（n = 3 次独立重复）\nError bars: SD (n = 3 independent replicates)",
+      "format": "stacked",
+      "box": {
+        "h": 20,
+        "w": 420,
+        "x": 110,
+        "y": 486
+      },
+      "rotated": null,
+      "font_size_pt": 6,
+      "flags": []
+    }
+  ],
+  "terminology_findings": [
+    {
+      "label": "L5",
+      "term_zh": "标准差",
+      "term_en": "standard deviation",
+      "issue": "中文用了术语表词条，英文未用对应译法，核对是否同义异译"
+    }
+  ],
+  "flag_count": 0
+}

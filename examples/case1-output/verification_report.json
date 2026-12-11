@@ -1,0 +1,82 @@
+{
+  "language": "bilingual",
+  "verdict": "PASS",
+  "labels_checked": 9,
+  "failures": 0,
+  "extra_observed_ids": [],
+  "results": [
+    {
+      "id": "L1",
+      "role": "title",
+      "expected": "不同处理对细胞存活率的影响\nEffects of different treatments on cell viability",
+      "observed": "不同处理对细胞存活率的影响\nEffects of different treatments on cell viability",
+      "issues": [],
+      "status": "PASS"
+    },
+    {
+      "id": "L2",
+      "role": "axis_y",
+      "expected": "细胞存活率 (%)\nCell viability (%)",
+      "observed": "细胞存活率 (%)\nCell viability (%)",
+      "issues": [],
+      "status": "PASS"
+    },
+    {
+      "id": "L3",
+      "role": "legend",
+      "expected": "5 mg/mL 处理\n5 mg/mL treatment",
+      "observed": "5 mg/mL 处理\n5 mg/mL treatment",
+      "issues": [],
+      "status": "PASS"
+    },
+    {
+      "id": "L4",
+      "role": "axis_x",
+      "expected": "对照组\nControl",
+      "observed": "对照组\nControl",
+      "issues": [],
+      "status": "PASS"
+    },
+    {
+      "id": "L5",
+      "role": "axis_x",
+      "expected": "处理组 A\nTreatment A",
+      "observed": "处理组 A\nTreatment A",
+      "issues": [],
+      "status": "PASS"
+    },
+    {
+      "id": "L6",
+      "role": "axis_x",
+      "expected": "处理组 B\nTreatment B",
+      "observed": "处理组 B\nTreatment B",
+      "issues": [],
+      "status": "PASS"
+    },
+    {
+      "id": "L7",
+      "role": "annotation",
+      "expected": "p < 0.05",
+      "observed": "p < 0.05",
+      "issues": [],
+      "status": "PASS"
+    },
+    {
+      "id": "L8",
+      "role": "note",
+      "expected": "注：CO₂ 培养箱，37 °C，温度记录见附表\nNote: CO₂ incubator, 37 °C; temperature records in the supplement",
+      "observed": "注：CO₂ 培养箱，37 °C，温度记录见附表\nNote: CO₂ incubator, 37 °C; temperature records in the supplement",
+      "issues": [],
+      "status": "PASS"
+    },
+    {
+      "id": "L9",
+      "role": "caption",
+      "expected": "不同处理对细胞存活率的影响。数据以均值 ± 标准差表示（n = 6）\nEffects of different treatments on cell viability. Data are presented as mean ± SD (n = 6)",
+      "observed": "不同处理对细胞存活率的影响。数据以均值 ± 标准差表示（n = 6）\nEffects of different treatments on cell viability. Data are presented as mean ± SD (n = 6)",
+      "issues": [],
+      "status": "PASS"
+    }
+  ],
+  "note": "回读文本由执行者从成图逐字转录/OCR；本脚本做逐字比对与语言版本检查。非目标图形是否保持原样须另行目视比对原图（见 verification-checklist）。"
+}

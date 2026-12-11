@@ -1,0 +1,175 @@
+{
+  "case_id": "example-case1-bilingual-bar-chart",
+  "format": "stacked",
+  "glossary_terms": 6,
+  "labels": [
+    {
+      "id": "L1",
+      "role": "title",
+      "location": "图题，顶部居中",
+      "original_text": "不同处理对细胞存活率的影响",
+      "exact_text_zh": "不同处理对细胞存活率的影响",
+      "exact_text_en": "Effects of different treatments on cell viability",
+      "assembled_text": "不同处理对细胞存活率的影响\nEffects of different treatments on cell viability",
+      "format": "stacked",
+      "box": {
+        "h": 56,
+        "w": 500,
+        "x": 130,
+        "y": 8
+      },
+      "rotated": null,
+      "font_size_pt": 14,
+      "flags": []
+    },
+    {
+      "id": "L2",
+      "role": "axis_y",
+      "location": "y 轴标题，旋转 -90°",
+      "original_text": "细胞存活率(%)",
+      "exact_text_zh": "细胞存活率 (%)",
+      "exact_text_en": "Cell viability (%)",
+      "assembled_text": "细胞存活率 (%)\nCell viability (%)",
+      "format": "stacked",
+      "box": {
+        "h": 190,
+        "w": 60,
+        "x": 8,
+        "y": 150
+      },
+      "rotated": true,
+      "font_size_pt": 11,
+      "flags": []
+    },
+    {
+      "id": "L3",
+      "role": "legend",
+      "location": "图例，右上角",
+      "original_text": "5mg/mL 处理",
+      "exact_text_zh": "5 mg/mL 处理",
+      "exact_text_en": "5 mg/mL treatment",
+      "assembled_text": "5 mg/mL 处理\n5 mg/mL treatment",
+      "format": "stacked",
+      "box": {
+        "h": 30,
+        "w": 180,
+        "x": 480,
+        "y": 88
+      },
+      "rotated": null,
+      "font_size_pt": 10,
+      "flags": []
+    },
+    {
+      "id": "L4",
+      "role": "axis_x",
+      "location": "x 轴第 1 组",
+      "original_text": "对照组",
+      "exact_text_zh": "对照组",
+      "exact_text_en": "Control",
+      "assembled_text": "对照组\nControl",
+      "format": "stacked",
+      "box": {
+        "h": 40,
+        "w": 140,
+        "x": 150,
+        "y": 414
+      },
+      "rotated": null,
+      "font_size_pt": 11,
+      "flags": []
+    },
+    {
+      "id": "L5",
+      "role": "axis_x",
+      "location": "x 轴第 2 组",
+      "original_text": "处理组A",
+      "exact_text_zh": "处理组 A",
+      "exact_text_en": "Treatment A",
+      "assembled_text": "处理组 A\nTreatment A",
+      "format": "stacked",
+      "box": {
+        "h": 40,
+        "w": 140,
+        "x": 337,
+        "y": 414
+      },
+      "rotated": null,
+      "font_size_pt": 11,
+      "flags": []
+    },
+    {
+      "id": "L6",
+      "role": "axis_x",
+      "location": "x 轴第 3 组",
+      "original_text": "处理组B",
+      "exact_text_zh": "处理组 B",
+      "exact_text_en": "Treatment B",
+      "assembled_text": "处理组 B\nTreatment B",
+      "format": "stacked",
+      "box": {
+        "h": 40,
+        "w": 140,
+        "x": 523,
+        "y": 414
+      },
+      "rotated": null,
+      "font_size_pt": 11,
+      "flags": []
+    },
+    {
+      "id": "L7",
+      "role": "annotation",
+      "location": "A、B 两组显著性括号上方",
+      "original_text": "P<0.05",
+      "exact_text_zh": null,
+      "exact_text_en": null,
+      "assembled_text": "p < 0.05",
+      "format": "stacked",
+      "box": {
+        "h": 20,
+        "w": 90,
+        "x": 230,
+        "y": 70
+      },
+      "rotated": null,
+      "font_size_pt": 11,
+      "flags": []
+    },
+    {
+      "id": "L8",
+      "role": "note",
+      "location": "图下注释",
+      "original_text": "注：CO2培养箱，37℃，温度Temperature记录见附表",
+      "exact_text_zh": "注：CO₂ 培养箱，37 °C，温度记录见附表",
+      "exact_text_en": "Note: CO₂ incubator, 37 °C; temperature records in the supplement",
+      "assembled_text": "注：CO₂ 培养箱，37 °C，温度记录见附表\nNote: CO₂ incubator, 37 °C; temperature records in the supplement",
+      "format": "stacked",
+      "box": {
+        "h": 22,
+        "w": 560,
+        "x": 110,
+        "y": 470
+      },
+      "rotated": null,
+      "font_size_pt": 10,
+      "flags": []
+    },
+    {
+      "id": "L9",
+      "role": "caption",
+      "location": "图注（图外）",
+      "original_text": "图1 不同处理对细胞存活率的影响",
+      "exact_text_zh": "不同处理对细胞存活率的影响。数据以均值 ± 标准差表示（n = 6）",
+      "exact_text_en": "Effects of different treatments on cell viability. Data are presented as mean ± SD (n = 6)",
+      "assembled_text": "不同处理对细胞存活率的影响。数据以均值 ± 标准差表示（n = 6）\nEffects of different treatments on cell viability. Data are presented as mean ± SD (n = 6)",
+      "format": "stacked",
+      "box": null,
+      "rotated": null,
+      "font_size_pt": 10,
+      "flags": []
+    }
+  ],
+  "terminology_findings": [],
+  "flag_count": 0
+}

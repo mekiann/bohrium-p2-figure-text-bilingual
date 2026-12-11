@@ -1,0 +1,177 @@
+{
+  "case_id": "example-case1-bilingual-bar-chart",
+  "target_language": "bilingual",
+  "labels": [
+    {
+      "box": {
+        "h": 56,
+        "w": 500,
+        "x": 130,
+        "y": 8
+      },
+      "exact_text_en": "Effects of different treatments on cell viability",
+      "exact_text_zh": "不同处理对细胞存活率的影响",
+      "font_size_pt": 14,
+      "id": "L1",
+      "location": "图题，顶部居中",
+      "original_text": "不同处理对细胞存活率的影响",
+      "role": "title",
+      "corrected_text": "不同处理对细胞存活率的影响",
+      "correction_source": "given_bilingual_pair",
+      "issues_found": []
+    },
+    {
+      "box": {
+        "h": 190,
+        "w": 60,
+        "x": 8,
+        "y": 150
+      },
+      "exact_text_en": "Cell viability (%)",
+      "exact_text_zh": "细胞存活率 (%)",
+      "font_size_pt": 11,
+      "id": "L2",
+      "location": "y 轴标题，旋转 -90°",
+      "original_text": "细胞存活率(%)",
+      "role": "axis_y",
+      "corrected_text": "细胞存活率(%)",
+      "correction_source": "given_bilingual_pair",
+      "issues_found": [
+        "R11"
+      ]
+    },
+    {
+      "box": {
+        "h": 30,
+        "w": 180,
+        "x": 480,
+        "y": 88
+      },
+      "exact_text_en": "5 mg/mL treatment",
+      "exact_text_zh": "5 mg/mL 处理",
+      "font_size_pt": 10,
+      "id": "L3",
+      "location": "图例，右上角",
+      "original_text": "5mg/mL 处理",
+      "role": "legend",
+      "corrected_text": "5mg/mL 处理",
+      "correction_source": "given_bilingual_pair",
+      "issues_found": [
+        "R01"
+      ]
+    },
+    {
+      "box": {
+        "h": 40,
+        "w": 140,
+        "x": 150,
+        "y": 414
+      },
+      "exact_text_en": "Control",
+      "exact_text_zh": "对照组",
+      "font_size_pt": 11,
+      "id": "L4",
+      "location": "x 轴第 1 组",
+      "original_text": "对照组",
+      "role": "axis_x",
+      "corrected_text": "对照组",
+      "correction_source": "given_bilingual_pair",
+      "issues_found": []
+    },
+    {
+      "box": {
+        "h": 40,
+        "w": 140,
+        "x": 337,
+        "y": 414
+      },
+      "exact_text_en": "Treatment A",
+      "exact_text_zh": "处理组 A",
+      "font_size_pt": 11,
+      "id": "L5",
+      "location": "x 轴第 2 组",
+      "original_text": "处理组A",
+      "role": "axis_x",
+      "corrected_text": "处理组A",
+      "correction_source": "given_bilingual_pair",
+      "issues_found": [
+        "R10"
+      ]
+    },
+    {
+      "box": {
+        "h": 40,
+        "w": 140,
+        "x": 523,
+        "y": 414
+      },
+      "exact_text_en": "Treatment B",
+      "exact_text_zh": "处理组 B",
+      "font_size_pt": 11,
+      "id": "L6",
+      "location": "x 轴第 3 组",
+      "original_text": "处理组B",
+      "role": "axis_x",
+      "corrected_text": "处理组B",
+      "correction_source": "given_bilingual_pair",
+      "issues_found": [
+        "R10"
+      ]
+    },
+    {
+      "box": {
+        "h": 20,
+        "w": 90,
+        "x": 230,
+        "y": 70
+      },
+      "exact_text": "p < 0.05",
+      "font_size_pt": 11,
+      "id": "L7",
+      "location": "A、B 两组显著性括号上方",
+      "original_text": "P<0.05",
+      "role": "annotation",
+      "corrected_text": "p < 0.05",
+      "correction_source": "given_exact_text",
+      "issues_found": [
+        "R03"
+      ]
+    },
+    {
+      "box": {
+        "h": 22,
+        "w": 560,
+        "x": 110,
+        "y": 470
+      },
+      "exact_text_en": "Note: CO₂ incubator, 37 °C; temperature records in the supplement",
+      "exact_text_zh": "注：CO₂ 培养箱，37 °C，温度记录见附表",
+      "font_size_pt": 10,
+      "id": "L8",
+      "location": "图下注释",
+      "original_text": "注：CO2培养箱，37℃，温度Temperature记录见附表",
+      "role": "note",
+      "corrected_text": "注：CO2培养箱，37℃，温度Temperature记录见附表",
+      "correction_source": "given_bilingual_pair",
+      "issues_found": [
+        "R07",
+        "R10",
+        "R10",
+        "R10",
+        "R19"
+      ]
+    },
+    {
+      "exact_text_en": "Effects of different treatments on cell viability. Data are presented as mean ± SD (n = 6)",
+      "exact_text_zh": "不同处理对细胞存活率的影响。数据以均值 ± 标准差表示（n = 6）",
+      "font_size_pt": 10,
+      "id": "L9",
+      "location": "图注（图外）",
+      "original_text": "图1 不同处理对细胞存活率的影响",
+      "role": "caption",
+      "corrected_text": "图1 不同处理对细胞存活率的影响",
+      "correction_source": "given_bilingual_pair",
+      "issues_found": []
+    }
+  ]
+}

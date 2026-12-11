@@ -1,0 +1,211 @@
+{
+  "min_font_pt": 7.0,
+  "plans": [
+    {
+      "id": "L1",
+      "role": "title",
+      "text": "不同处理对细胞存活率的影响\nEffects of different treatments on cell viability",
+      "font_size_pt": 14,
+      "min_font_pt": 7.0,
+      "est_width_px_at_font": 703.0,
+      "strategies": [
+        "按 2 行换行排版，行距 1.25 倍字号，居中对齐原标签锚点"
+      ],
+      "verdict": "fits",
+      "box": {
+        "h": 56,
+        "w": 500,
+        "x": 130,
+        "y": 8
+      },
+      "wrapped_lines": [
+        "不同处理对细胞存活率的影响",
+        "Effects of different treatments on cell viability"
+      ],
+      "line_count": 2,
+      "needed_height_px": 46.7
+    },
+    {
+      "id": "L2",
+      "role": "axis_y",
+      "text": "细胞存活率 (%)\nCell viability (%)",
+      "font_size_pt": 11,
+      "min_font_pt": 7.0,
+      "est_width_px_at_font": 223.8,
+      "strategies": [
+        "按 2 行换行排版，行距 1.25 倍字号，居中对齐原标签锚点"
+      ],
+      "verdict": "fits",
+      "box": {
+        "h": 190,
+        "w": 60,
+        "x": 8,
+        "y": 150
+      },
+      "wrapped_lines": [
+        "细胞存活率 (%)",
+        "Cell viability (%)"
+      ],
+      "line_count": 2,
+      "needed_height_px": 36.7
+    },
+    {
+      "id": "L3",
+      "role": "legend",
+      "text": "5 mg/mL 处理\n5 mg/mL treatment",
+      "font_size_pt": 10,
+      "min_font_pt": 7.0,
+      "est_width_px_at_font": 194.1,
+      "strategies": [
+        "换行后 2 行需高 33px > 框高 30px：扩大框高/移开相邻元素/双语改上下两行小字号（≥7.0pt）；禁止遮挡数据区"
+      ],
+      "verdict": "overflow_height",
+      "box": {
+        "h": 30,
+        "w": 180,
+        "x": 480,
+        "y": 88
+      },
+      "wrapped_lines": [
+        "5 mg/mL 处理",
+        "5 mg/mL treatment"
+      ],
+      "line_count": 2,
+      "needed_height_px": 33.3
+    },
+    {
+      "id": "L4",
+      "role": "axis_x",
+      "text": "对照组\nControl",
+      "font_size_pt": 11,
+      "min_font_pt": 7.0,
+      "est_width_px_at_font": 104.7,
+      "strategies": [
+        "按 2 行换行排版，行距 1.25 倍字号，居中对齐原标签锚点"
+      ],
+      "verdict": "fits",
+      "box": {
+        "h": 40,
+        "w": 140,
+        "x": 150,
+        "y": 414
+      },
+      "wrapped_lines": [
+        "对照组",
+        "Control"
+      ],
+      "line_count": 2,
+      "needed_height_px": 36.7
+    },
+    {
+      "id": "L5",
+      "role": "axis_x",
+      "text": "处理组 A\nTreatment A",
+      "font_size_pt": 11,
+      "min_font_pt": 7.0,
+      "est_width_px_at_font": 149.9,
+      "strategies": [
+        "按 2 行换行排版，行距 1.25 倍字号，居中对齐原标签锚点"
+      ],
+      "verdict": "fits",
+      "box": {
+        "h": 40,
+        "w": 140,
+        "x": 337,
+        "y": 414
+      },
+      "wrapped_lines": [
+        "处理组 A",
+        "Treatment A"
+      ],
+      "line_count": 2,
+      "needed_height_px": 36.7
+    },
+    {
+      "id": "L6",
+      "role": "axis_x",
+      "text": "处理组 B\nTreatment B",
+      "font_size_pt": 11,
+      "min_font_pt": 7.0,
+      "est_width_px_at_font": 149.9,
+      "strategies": [
+        "按 2 行换行排版，行距 1.25 倍字号，居中对齐原标签锚点"
+      ],
+      "verdict": "fits",
+      "box": {
+        "h": 40,
+        "w": 140,
+        "x": 523,
+        "y": 414
+      },
+      "wrapped_lines": [
+        "处理组 B",
+        "Treatment B"
+      ],
+      "line_count": 2,
+      "needed_height_px": 36.7
+    },
+    {
+      "id": "L7",
+      "role": "annotation",
+      "text": "p < 0.05",
+      "font_size_pt": 11,
+      "min_font_pt": 7.0,
+      "est_width_px_at_font": 54.3,
+      "strategies": [],
+      "verdict": "fits",
+      "box": {
+        "h": 20,
+        "w": 90,
+        "x": 230,
+        "y": 70
+      },
+      "wrapped_lines": [
+        "p < 0.05"
+      ],
+      "line_count": 1,
+      "needed_height_px": 18.3
+    },
+    {
+      "id": "L8",
+      "role": "note",
+      "text": "注：CO₂ 培养箱，37 °C，温度记录见附表\nNote: CO₂ incubator, 37 °C; temperature records in the supplement",
+      "font_size_pt": 10,
+      "min_font_pt": 7.0,
+      "est_width_px_at_font": 687.3,
+      "strategies": [
+        "换行后 2 行需高 33px > 框高 22px：扩大框高/移开相邻元素/双语改上下两行小字号（≥7.0pt）；禁止遮挡数据区"
+      ],
+      "verdict": "overflow_height",
+      "box": {
+        "h": 22,
+        "w": 560,
+        "x": 110,
+        "y": 470
+      },
+      "wrapped_lines": [
+        "注：CO₂ 培养箱，37 °C，温度记录见附表",
+        "Note: CO₂ incubator, 37 °C; temperature records in the supplement"
+      ],
+      "line_count": 2,
+      "needed_height_px": 33.3
+    },
+    {
+      "id": "L9",
+      "role": "caption",
+      "text": "不同处理对细胞存活率的影响。数据以均值 ± 标准差表示（n = 6）\nEffects of different treatments on cell viability. Data are presented as mean ± SD (n = 6)",
+      "font_size_pt": 10,
+      "min_font_pt": 7.0,
+      "est_width_px_at_font": 978.0,
+      "strategies": [],
+      "verdict": "no_box_estimate_only"
+    }
+  ],
+  "collisions": [],
+  "out_of_canvas": [],
+  "summary": {
+    "fits": 6,
+    "no_box_estimate_only": 1,
+    "overflow_height": 2
+  }
+}

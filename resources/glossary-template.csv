@@ -1,0 +1,9 @@
+zh,en,abbr_zh,abbr_en,note
+细胞存活率,cell viability,,,轴标常用；勿译作 survival rate（那是生存率）
+对照组,control group,,,
+处理组,treatment group,,,
+标准差,standard deviation,,SD,图注须声明 SD/SE/95% CI
+样本量,sample size,,n,n 斜体
+显著性,significance,,,星号阈值在图注定义
+浓度,concentration,,,
+温度,temperature,,,

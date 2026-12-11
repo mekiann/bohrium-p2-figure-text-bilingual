@@ -1,0 +1,156 @@
+{
+  "case_id": "example-case1-bilingual-bar-chart",
+  "target_language": "bilingual",
+  "labels": [
+    {
+      "id": "L1",
+      "role": "title",
+      "original_text": "不同处理对细胞存活率的影响",
+      "issue_count": 0,
+      "issues": []
+    },
+    {
+      "id": "L2",
+      "role": "axis_y",
+      "original_text": "细胞存活率(%)",
+      "issue_count": 1,
+      "issues": [
+        {
+          "rule": "R11",
+          "severity": "warn",
+          "desc": "中英文标点混用 (full/half-width punctuation)",
+          "matched": "率(%)",
+          "suggestion": "率 (%)",
+          "reason": "中文轴标单位括号前留空格：存活率 (%)"
+        }
+      ]
+    },
+    {
+      "id": "L3",
+      "role": "legend",
+      "original_text": "5mg/mL 处理",
+      "issue_count": 1,
+      "issues": [
+        {
+          "rule": "R01",
+          "severity": "error",
+          "desc": "数值与单位之间缺空格 (number-unit spacing)",
+          "matched": "mg",
+          "suggestion": " mg",
+          "reason": "SI 写法：数值与单位间留空格，如 5 mg、10 mL"
+        }
+      ]
+    },
+    {
+      "id": "L4",
+      "role": "axis_x",
+      "original_text": "对照组",
+      "issue_count": 0,
+      "issues": []
+    },
+    {
+      "id": "L5",
+      "role": "axis_x",
+      "original_text": "处理组A",
+      "issue_count": 1,
+      "issues": [
+        {
+          "rule": "R10",
+          "severity": "warn",
+          "desc": "中英文之间缺空格 (zh-en spacing)",
+          "matched": "组A",
+          "suggestion": "组 A",
+          "reason": "中文与英文/数字之间留一个空格（盘古之白）"
+        }
+      ]
+    },
+    {
+      "id": "L6",
+      "role": "axis_x",
+      "original_text": "处理组B",
+      "issue_count": 1,
+      "issues": [
+        {
+          "rule": "R10",
+          "severity": "warn",
+          "desc": "中英文之间缺空格 (zh-en spacing)",
+          "matched": "组B",
+          "suggestion": "组 B",
+          "reason": "中文与英文/数字之间留一个空格（盘古之白）"
+        }
+      ]
+    },
+    {
+      "id": "L7",
+      "role": "annotation",
+      "original_text": "P<0.05",
+      "issue_count": 1,
+      "issues": [
+        {
+          "rule": "R03",
+          "severity": "error",
+          "desc": "p 值格式 (p-value format)",
+          "matched": "P<0.05",
+          "suggestion": "p < 0.05",
+          "reason": "p 小写斜体，与符号、数值间留空格：p < 0.05"
+        }
+      ]
+    },
+    {
+      "id": "L8",
+      "role": "note",
+      "original_text": "注：CO2培养箱，37℃，温度Temperature记录见附表",
+      "issue_count": 5,
+      "issues": [
+        {
+          "rule": "R07",
+          "severity": "error",
+          "desc": "化学式下标未下标 (chemical subscript)",
+          "matched": "CO2",
+          "suggestion": "CO₂",
+          "reason": "化学式下标：CO2 → CO₂"
+        },
+        {
+          "rule": "R10",
+          "severity": "warn",
+          "desc": "中英文之间缺空格 (zh-en spacing)",
+          "matched": "度T",
+          "suggestion": "度 T",
+          "reason": "中文与英文/数字之间留一个空格（盘古之白）"
+        },
+        {
+          "rule": "R10",
+          "severity": "warn",
+          "desc": "中英文之间缺空格 (zh-en spacing)",
+          "matched": "e记",
+          "suggestion": "e 记",
+          "reason": "中文与英文/数字之间留一个空格（盘古之白）"
+        },
+        {
+          "rule": "R10",
+          "severity": "warn",
+          "desc": "中英文之间缺空格 (zh-en spacing)",
+          "matched": "O2培",
+          "suggestion": "O2 培",
+          "reason": "英文/化学式与中文之间留一个空格"
+        },
+        {
+          "rule": "R19",
+          "severity": "warn",
+          "desc": "摄氏度符号 (degree Celsius)",
+          "matched": "℃",
+          "suggestion": "°C",
+          "reason": "用 °C（度号+大写 C），不用合字 ℃"
+        }
+      ]
+    },
+    {
+      "id": "L9",
+      "role": "caption",
+      "original_text": "图1 不同处理对细胞存活率的影响",
+      "issue_count": 0,
+      "issues": []
+    }
+  ],
+  "total_issues": 10
+}

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="520" viewBox="0 0 760 520">
+<rect width="760" height="520" fill="white"/>
+<text data-label="L1" x="380" y="34" font-size="19" font-weight="bold" text-anchor="middle">不同处理对细胞存活率的影响</text>
+<text data-label="L1" x="380" y="58" font-size="19" font-weight="bold" text-anchor="middle">Effects of different treatments on cell viability</text>
+<line x1="110" y1="410" x2="670" y2="410" stroke="#dddddd"/>
+<text x="100" y="414" font-size="13" text-anchor="end">0</text>
+<line x1="110" y1="344" x2="670" y2="344" stroke="#dddddd"/>
+<text x="100" y="348" font-size="13" text-anchor="end">20</text>
+<line x1="110" y1="278" x2="670" y2="278" stroke="#dddddd"/>
+<text x="100" y="282" font-size="13" text-anchor="end">40</text>
+<line x1="110" y1="212" x2="670" y2="212" stroke="#dddddd"/>
+<text x="100" y="216" font-size="13" text-anchor="end">60</text>
+<line x1="110" y1="146" x2="670" y2="146" stroke="#dddddd"/>
+<text x="100" y="150" font-size="13" text-anchor="end">80</text>
+<line x1="110" y1="80" x2="670" y2="80" stroke="#dddddd"/>
+<text x="100" y="84" font-size="13" text-anchor="end">100</text>
+<line x1="110" y1="80" x2="110" y2="410" stroke="black"/>
+<line x1="110" y1="410" x2="670" y2="410" stroke="black"/>
+<rect x="151" y="106" width="105" height="304" fill="#4C78A8"/>
+<text data-label="L4" x="203" y="432" font-size="14" text-anchor="middle">对照组</text>
+<text data-label="L4" x="203" y="450" font-size="14" text-anchor="middle">Control</text>
+<rect x="338" y="166" width="105" height="244" fill="#F58518"/>
+<text data-label="L5" x="390" y="432" font-size="14" text-anchor="middle">处理组 A</text>
+<text data-label="L5" x="390" y="450" font-size="14" text-anchor="middle">Treatment A</text>
+<rect x="524" y="219" width="105" height="191" fill="#54A24B"/>
+<text data-label="L6" x="577" y="432" font-size="14" text-anchor="middle">处理组 B</text>
+<text data-label="L6" x="577" y="450" font-size="14" text-anchor="middle">Treatment B</text>
+<text data-label="L2" x="34" y="245" font-size="15" text-anchor="middle" transform="rotate(-90 34 245)">细胞存活率 (%)</text>
+<text data-label="L2" x="54" y="245" font-size="15" text-anchor="middle" transform="rotate(-90 54 245)">Cell viability (%)</text>
+<rect x="460" y="88" width="200" height="50" fill="white" stroke="#999999"/>
+<rect x="468" y="97" width="14" height="12" fill="#4C78A8"/>
+<text data-label="L3" x="488" y="108" font-size="13">5 mg/mL 处理</text>
+<text data-label="L3" x="488" y="126" font-size="13">5 mg/mL treatment</text>
+<path d="M203 110 V98 H390 V110" fill="none" stroke="black"/>
+<text data-label="L7" x="297" y="92" font-size="14" text-anchor="middle">p &lt; 0.05</text>
+<text data-label="L8" x="110" y="484" font-size="13">注：CO₂ 培养箱，37 °C，温度记录见附表</text>
+<text data-label="L8" x="110" y="502" font-size="13">Note: CO₂ incubator, 37 °C; temperature records in the supplement</text>
+</svg>
