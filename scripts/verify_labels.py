@@ -75,6 +75,11 @@ def first_diff(a, b):
 def language_ok(text, language, allow_latin_terms):
     if language == "zh":
         if not has_cjk(text):
+            # language-neutral labels (p < 0.05, ticks, n = 6, units)
+            # legitimately have no Chinese in a Chinese figure
+            if not has_latin_word(text) or re.search(
+                    r"^[^A-Za-z]*[A-Za-z]{1,3}[^A-Za-z]*\d", text or ""):
+                return True, ""
             return False, "要求中文版，但标签无中文"
         stripped = text
         for term in allow_latin_terms:
