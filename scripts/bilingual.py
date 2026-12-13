@@ -108,7 +108,7 @@ def check_consistency(labels, glossary):
     return findings
 
 
-def caption(labels, fig_no):
+def caption(labels, fig_no, fmt="stacked"):
     """Build bilingual figure caption from labels with role=caption.
     Convention: 图 N 中文题注。 / Fig. N English caption."""
     caps = [l for l in labels if l.get("role") == "caption"]
@@ -116,16 +116,18 @@ def caption(labels, fig_no):
     for lab in caps:
         zh = (lab.get("exact_text_zh") or "").strip()
         en = (lab.get("exact_text_en") or "").strip()
-        if zh:
+        if zh and fmt != "en":
             zh = re.sub(r"^图\s*\d+\s*", "", zh)
             lines.append(f"图 {fig_no} {zh}" +
                          ("" if zh.endswith(("。", "．")) else "。"))
-        if en:
+        if en and fmt != "zh":
             en = re.sub(r"^(Fig\.?|Figure)\s*\d+\s*", "", en)
             lines.append(f"Fig. {fig_no} {en}" +
                          ("" if en.endswith(".") else "."))
-        if not zh or not en:
-            lines.append(f"<!-- {lab.get('id')}: 双语图注缺一侧给定文本，"
+        missing = (fmt in ("stacked", "inline") and (not zh or not en)) \
+            or (fmt == "zh" and not zh) or (fmt == "en" and not en)
+        if missing:
+            lines.append(f"<!-- {lab.get('id')}: 图注缺要求语言的给定文本，"
                          "禁止自行补译 -->")
     return "\n".join(lines) + ("\n" if lines else "")
 
@@ -133,7 +135,9 @@ def caption(labels, fig_no):
 def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("--labels", required=True)
-    p.add_argument("--glossary", required=True)
+    p.add_argument("--glossary",
+                   help="optional; omit when the case gives exact_text "
+                        "per label and no zh-en glossary")
     p.add_argument("--format", default="stacked",
                    choices=["stacked", "inline", "zh", "en"])
     p.add_argument("--out", required=True)
@@ -144,7 +148,7 @@ def main():
     with open(args.labels, encoding="utf-8") as f:
         data = json.load(f)
     labels = data["labels"] if isinstance(data, dict) else data
-    glossary = load_glossary(args.glossary)
+    glossary = load_glossary(args.glossary) if args.glossary else []
 
     out_labels, n_flags = [], 0
     for lab in labels:
@@ -172,7 +176,10 @@ def main():
         json.dump(result, f, ensure_ascii=False, indent=2)
     if args.caption:
         with open(args.caption, "w", encoding="utf-8") as f:
-            f.write("# 双语图注\n\n" + caption(labels, args.fig_no))
+            heading = {"zh": "# 图注", "en": "# Caption"}.get(
+                args.format, "# 双语图注")
+            f.write(heading + "\n\n"
+                    + caption(labels, args.fig_no, args.format))
     print(f"bilingual: {len(out_labels)} labels, format={args.format}, "
           f"flags={n_flags}, terminology findings={len(consistency)} "
           f"-> {args.out}")
