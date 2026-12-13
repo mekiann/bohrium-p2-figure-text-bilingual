@@ -34,7 +34,7 @@
 
 ## 5. 交付物
 - [ ] 修正后图片（案例要求的语言版本）已放入 /app/output。
-- [ ] 标签核对结果（verification_report）已生成且为 PASS，
+- [ ] 标签核对结果（label_verification.json/.md，或合同指定文件名）已生成且为 PASS，
       或未通过项如实写入 result.json 的 limitations。
 - [ ] result.json 含 case_id 与 output_contract 全部必填字段
       （assemble_result.py 校验无 missing）。
