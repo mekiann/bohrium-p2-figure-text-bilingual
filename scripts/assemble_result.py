@@ -37,6 +37,10 @@ def contract_fields(case):
                 if name:
                     fields.append((name, bool(item.get("required", True))))
     elif isinstance(contract, dict):
+        nested = contract.get("required_fields") or contract.get("fields") \
+            or contract.get("properties") or contract.get("required")
+        if nested is not None and not isinstance(nested, (str, bool)):
+            return contract_fields({"output_contract": nested})
         for name, spec in contract.items():
             required = True
             if isinstance(spec, dict):
@@ -77,6 +81,24 @@ def main():
         result["label_verification"] = args.verification
     result.update(values)
     result["case_id"] = case_id  # never let values overwrite the id
+    # Fill common contract-name aliases from the values actually produced,
+    # so e.g. a contract asking for image_file is satisfied by --image.
+    aliases = {
+        "output_image": ("image_file", "image", "output_image_file",
+                         "corrected_image", "figure", "output_figure"),
+        "language_version": ("language", "target_language",
+                             "output_language"),
+        "label_verification": ("verification", "verification_file",
+                               "verification_report",
+                               "label_verification_file"),
+        "status": ("result_status",),
+    }
+    contract_names = {name for name, _ in contract_fields(case)}
+    for canonical, names in aliases.items():
+        if canonical in result:
+            for name in names:
+                if name in contract_names:
+                    result.setdefault(name, result[canonical])
 
     fields = contract_fields(case)
     missing = [name for name, req in fields
